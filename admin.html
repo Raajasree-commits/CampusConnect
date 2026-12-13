@@ -1,8 +1,98 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Admin Dashboard | CampusConnect</title><link rel="stylesheet" href="css/style.css"></head><body>
-<header class="header"><a class="brand" href="index.html"><span class="brand-icon">C</span><span>Campus<span>Connect</span><small>ADMIN CONTROL PANEL</small></span></a><button class="menu-btn" onclick="toggleMenu()">☰</button><nav id="nav"><a href="index.html">View Website</a><a href="#registeredStudents">Registrations</a><a href="#eventSummary">Event Summary</a><button class="nav-button" onclick="adminLogout()">Logout</button></nav></header>
-<section class="admin-hero"><div><span class="eyebrow light">CAMPUSCONNECT CONTROL ROOM</span><h1>Admin Dashboard</h1><p>Review student registrations and monitor event participation.</p></div><div class="admin-avatar">👩‍💼</div></section>
-<main class="admin-main"><div class="admin-stats"><article><span>📅</span><small>Total Events</small><strong id="totalEvents">13</strong></article><article><span>👩‍🎓</span><small>Registered Students</small><strong id="totalStudents">0</strong></article><article><span>🎟️</span><small>Total Registrations</small><strong id="totalRegistrations">0</strong></article><article><span>🧠</span><small>Workshops</small><strong id="totalWorkshops">3</strong></article></div>
-<section class="admin-panel" id="registeredStudents"><div class="panel-title"><div><span class="eyebrow">STUDENT RECORDS</span><h2>Registered Students</h2><p>All registrations submitted through the website are displayed here.</p></div><button class="btn btn-danger" onclick="clearRegistrations()">Clear All Registrations</button></div><div class="table-scroll"><table><thead><tr><th>#</th><th>Student Name</th><th>Email</th><th>Phone</th><th>Department</th><th>Year</th><th>Selected Event</th><th>Registered On</th></tr></thead><tbody id="registrationTable"><tr><td colspan="8" class="empty-cell">No registrations yet. Student registrations will appear here.</td></tr></tbody></table></div></section>
-<section class="admin-panel" id="eventSummary"><div class="panel-title"><div><span class="eyebrow">EVENT OVERVIEW</span><h2>Event-wise Registrations</h2><p>See how many students have registered for each activity.</p></div></div><div id="eventCounts" class="event-counts"></div></section>
-<div class="admin-warning">Demo project note: this version uses browser LocalStorage. Admin login is a demonstration only, not secure authentication. Registration records are available in the same browser and device only.</div></main>
-<footer><small class="copyright">© 2026 CampusConnect Admin Panel</small></footer><script src="js/app.js"></script></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard | CampusConnect</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+<a class="brand" href="index.html">
+<span class="brand-icon">C</span>
+<span>Campus<span>Connect</span><small>ADMIN CONTROL PANEL</small></span>
+</a>
+<button class="menu-btn" onclick="toggleMenu()">☰</button>
+<nav id="nav">
+<a href="index.html">View Website</a>
+<a href="#registeredStudents">Registrations</a>
+<a href="#eventSummary">Event Summary</a>
+<button class="nav-button" onclick="adminLogout()">Logout</button>
+</nav>
+</header>
+
+<section class="admin-hero">
+<div>
+<span class="eyebrow light">CAMPUSCONNECT CONTROL ROOM</span>
+<h1>Admin Dashboard</h1>
+<p>Review student registrations and monitor event participation.</p>
+</div>
+<div class="admin-avatar">👩‍💼</div>
+</section>
+
+<main class="admin-main">
+
+<div class="admin-stats">
+<article><span>📅</span><small>Total Events</small><strong id="totalEvents">13</strong></article>
+<article><span>👩‍🎓</span><small>Registered Students</small><strong id="totalStudents">0</strong></article>
+<article><span>🎟️</span><small>Total Registrations</small><strong id="totalRegistrations">0</strong></article>
+<article><span>🧠</span><small>Workshops</small><strong id="totalWorkshops">3</strong></article>
+</div>
+
+<section class="admin-panel" id="registeredStudents">
+<div class="panel-title">
+<div>
+<span class="eyebrow">STUDENT RECORDS</span>
+<h2>Registered Students</h2>
+<p>All registrations submitted through the website are displayed here.</p>
+</div>
+<button class="btn btn-danger" onclick="clearRegistrations()">Clear All Registrations</button>
+</div>
+
+<div class="table-scroll">
+<table>
+<thead>
+<tr>
+<th>#</th>
+<th>Student Name</th>
+<th>Email</th>
+<th>Phone</th>
+<th>Department</th>
+<th>Year</th>
+<th>Selected Event</th>
+<th>Registered On</th>
+</tr>
+</thead>
+<tbody id="registrationTable">
+<tr><td colspan="8" class="empty-cell">No registrations yet. Student registrations will appear here.</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+
+<section class="admin-panel" id="eventSummary">
+<div class="panel-title">
+<div>
+<span class="eyebrow">EVENT OVERVIEW</span>
+<h2>Event-wise Registrations</h2>
+<p>See how many students have registered for each activity.</p>
+</div>
+</div>
+<div id="eventCounts" class="event-counts"></div>
+</section>
+
+<div class="admin-warning">
+Demo project note: this version uses browser LocalStorage. Admin login is a demonstration only, not secure authentication. Registration records are available in the same browser and device only.
+</div>
+
+</main>
+
+<footer>
+<small class="copyright">© 2026 CampusConnect Admin Panel</small>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

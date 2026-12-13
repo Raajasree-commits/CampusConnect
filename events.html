@@ -1,5 +1,75 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Events | CampusConnect</title><link rel="stylesheet" href="css/style.css"></head><body>
-<header class="header"><a class="brand" href="index.html"><span class="brand-icon">C</span><span>Campus<span>Connect</span><small>DISCOVER YOUR CAMPUS</small></span></a><button class="menu-btn" onclick="toggleMenu()">☰</button><nav id="nav"><a href="index.html">Home</a><a class="active" href="events.html">Events</a><a href="campus.html">Campus Details</a><a href="my-registrations.html">My Registrations</a><a class="nav-button" href="admin-login.html">Admin</a></nav></header>
-<section class="page-hero"><span class="eyebrow light">FIND YOUR NEXT EXPERIENCE</span><h1>Events & Workshops</h1><p>From coding challenges to creative celebrations, there's something for everyone.</p></section>
-<main class="section"><div class="filters"><input id="searchInput" type="search" placeholder="Search events, topics or venues..." oninput="renderEvents()"><select id="categoryFilter" onchange="renderEvents()"><option value="all">All activities</option><option value="event">Events</option><option value="workshop">Workshops</option></select></div><div class="cards" id="allEvents"></div></main>
-<footer><div class="footer-inner"><div class="brand footer-brand"><span class="brand-icon">C</span><span>Campus<span>Connect</span><small>DISCOVER YOUR CAMPUS</small></span></div><p>Find your people. Explore your interests. Make campus memories.</p></div><small class="copyright">© 2026 CampusConnect</small></footer><script src="js/app.js"></script></body></html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Events | CampusConnect</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+<a class="brand" href="index.html">
+<span class="brand-icon">C</span>
+<span>Campus<span>Connect</span>
+<small>DISCOVER YOUR CAMPUS</small></span>
+</a>
+
+<button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+<nav id="nav">
+<a href="index.html">Home</a>
+<a class="active" href="events.html">Events</a>
+<a href="campus.html">Campus Details</a>
+<a href="my-registrations.html">My Registrations</a>
+<a class="nav-button" href="admin-login.html">Admin</a>
+</nav>
+</header>
+
+<section class="page-hero">
+<span class="eyebrow light">FIND YOUR NEXT EXPERIENCE</span>
+<h1>Events & Workshops</h1>
+<p>From coding challenges to creative celebrations, there's something for everyone.</p>
+</section>
+
+<main class="section">
+
+<div class="filters">
+<input
+id="searchInput"
+type="search"
+placeholder="Search events, topics or venues..."
+oninput="renderEvents()">
+
+<select id="categoryFilter" onchange="renderEvents()">
+<option value="all">All activities</option>
+<option value="event">Events</option>
+<option value="workshop">Workshops</option>
+</select>
+</div>
+
+<div class="cards" id="allEvents"></div>
+
+</main>
+
+<footer>
+<div class="footer-inner">
+
+<div class="brand footer-brand">
+<span class="brand-icon">C</span>
+<span>Campus<span>Connect</span>
+<small>DISCOVER YOUR CAMPUS</small></span>
+</div>
+
+<p>Find your people. Explore your interests. Make campus memories.</p>
+
+</div>
+
+<small class="copyright">© 2026 CampusConnect</small>
+</footer>
+
+<script src="app.js"></script>
+
+</body>
+</html>
